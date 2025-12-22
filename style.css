@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b68f8f;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.form-box {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background: #12073a;
+    color: rgb(210, 212, 164);
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    background: rgb(173, 200, 167);
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #86afc2;
+    text-align: center;
+}
+
+.delete-btn {
+    color: red;
+    text-decoration: none;
+}
